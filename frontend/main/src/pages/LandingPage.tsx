@@ -46,9 +46,9 @@ export function LandingPage() {
       <section id="landing-hero">
         <article className="card">
           <div className="hero-head">
-            <h1>Loomia, !</h1>
+            <h1>Loomia, é um lugar livre, para todos!</h1>
             <p className="lead">Loomia é um mundo virtual gratuito onde você constrói seu próprio lugar
-               com blocos, conhece novos amigos online e batalha nas Arenas de Tijolo. Crie cidades, 
+               com blocos, conhece novos amigos online e compartilha com as pessoas. Crie cidades, 
                veículos, cenários e armadilhas com milhares de blocos virtuais.</p>
           </div>
 
@@ -73,7 +73,6 @@ export function LandingPage() {
               <span className="hero-icon" aria-hidden="true">⚔️</span>
               <div>
                 <strong>Batalhe nas Ligas!</strong>
-                <p>Play with the slingshot, rocket, or other brick battle tools.</p>
                 <p>As ligas é um sistema onde você ganha prêmios e privilégios com base em seu nível.</p>
               </div>
             </div>
