@@ -1,0 +1,38 @@
+Start testing: Nov 14 15:08 -03
+----------------------------------------------------------
+1/1 Testing: world_format
+1/1 Test: world_format
+Command: "/media/adryan/imaginedevel/Projetos/loomia/application/client/build/loomia-tests"
+Directory: /media/adryan/imaginedevel/Projetos/loomia/application/client/../..
+"world_format" start time: Nov 14 15:08 -03
+Output:
+----------------------------------------------------------
+json
+  ok   parse de objeto
+  ok   número lido
+  ok   string com escape
+  ok   JSON inválido é recusado
+  ok   serializa vetor
+mapa real: data/worlds/baseplate.loom
+  FAIL carrega o .loom não consegui abrir data/worlds/baseplate.loom
+mapa do studio
+  ok   parseia itens/NPCs/scripts
+  ok   1 item
+  ok   1 npc com nome
+  ok   script local guardado
+  ok   script de física guardado
+  ok   ida e volta do studio
+  ok   scripts preservados
+  ok   NPCs preservados
+  ok   mapa sem blocos é recusado
+
+14 passaram, 1 falharam
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Failed.
+"world_format" end time: Nov 14 15:08 -03
+"world_format" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 14 15:08 -03

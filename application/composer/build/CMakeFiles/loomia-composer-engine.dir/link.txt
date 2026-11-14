@@ -1,0 +1,2 @@
+/usr/bin/ar qc libloomia-composer-engine.a "CMakeFiles/loomia-composer-engine.dir/engine/audio_engine.cpp.o" "CMakeFiles/loomia-composer-engine.dir/engine/bottom_panel.cpp.o" "CMakeFiles/loomia-composer-engine.dir/engine/file_io.cpp.o" "CMakeFiles/loomia-composer-engine.dir/engine/instrument_panel.cpp.o" "CMakeFiles/loomia-composer-engine.dir/engine/piano_roll.cpp.o" "CMakeFiles/loomia-composer-engine.dir/engine/timeline.cpp.o"
+/usr/bin/ranlib libloomia-composer-engine.a

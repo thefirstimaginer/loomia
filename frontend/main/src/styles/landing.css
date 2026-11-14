@@ -1,0 +1,271 @@
+/* ==========================================================================
+   Página inicial (landing) — apenas layout específico.
+   Componentes (card, botão, field) usam classes de components.css.
+   ========================================================================== */
+
+#landing {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  padding-block: 22px;
+}
+
+/* Permite que as células da grade encolham abaixo do min-content do conteúdo,
+   evitando que a grade inteira alargue para caber o catálogo de mundos. */
+#landing > * {
+  min-width: 0;
+}
+
+#landing-hero {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* Faz o card do login ter a mesma altura do card do hero na mesma linha. */
+#landing-hero > .card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+#landing-hero aside.card {
+  width: 280px;
+  max-width: none;
+  display: flex;
+  flex-direction: column;
+}
+
+#landing-hero > .card {
+  width: 100%;
+}
+
+#landing-login {
+  width: 100%;
+  max-width: 280px;
+}
+
+#login-form {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#captcha-input {
+  border: 2px solid var(--ink);
+  padding: 6px 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  min-width: 0;
+}
+
+.captcha-fieldset {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0;
+  flex-wrap: wrap;
+  border: 0;
+  padding: 0;
+}
+
+.captcha-canvas {
+  border: 2px solid var(--ink);
+  padding: 4px;
+  background: #fff;
+  width: 110px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.captcha-loading {
+  font-size: 11px;
+  color: var(--ink-soft);
+}
+
+.worlds-header-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  flex-wrap: nowrap;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.worlds-header-row .page-head {
+  flex: 0 0 auto;
+  min-width: 0;
+  margin: 0;
+}
+
+.worlds-header-row .page-head h2 {
+  margin: 0;
+  font-size: clamp(20px, 3vw, 24px);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.worlds-header-row .page-head .lead {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--ink-soft);
+  max-width: 200px;
+  white-space: normal;
+  line-height: 1.4;
+}
+
+#worlds-grid {
+  display: flex;
+  gap: 14px;
+  width: max-content;
+  animation: carousel 25s linear infinite;
+  will-change: transform;
+}
+
+.carousel-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-viewport:hover #worlds-grid {
+  animation-play-state: paused;
+}
+
+@keyframes carousel {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.world-grid-item {
+  list-style: none;
+  flex: 0 0 auto;
+  width: 260px;
+}
+
+.world-link {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.world-thumb {
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: var(--sky);
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.thumb-placeholder {
+  font: bold 24px "Snowman", Helvetica, Arial, sans-serif;
+  color: var(--ink-soft);
+}
+
+.world-info strong {
+  display: block;
+  font: bold 14px "Snowman", Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  margin: 0 0 2px;
+}
+
+.world-info small {
+  font-size: 11px;
+  color: var(--ink-soft);
+}
+
+.hero-features {
+  display: flex;
+  gap: 14px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.hero-feature {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.hero-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.hero-feature strong {
+  display: block;
+  font: bold 14px "Snowman", Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  margin: 0 0 2px;
+}
+
+.hero-feature p {
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.hero-cta {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-works {
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  #landing-hero {
+    grid-template-columns: 1fr;
+  }
+
+  /* Em uma única coluna, ambos os cards ocupam a largura total sem alargar. */
+  #landing-hero > .card,
+  #landing-hero aside.card {
+    width: auto;
+    max-width: 100%;
+    min-width: 0;
+    grid-column: 1 / -1;
+  }
+
+  /* No mobile, o catálogo quebra em coluna para o grid usar a largura total. */
+  .worlds-header-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .worlds-header-row .page-head {
+    margin-bottom: 0;
+  }
+
+  .worlds-header-row .page-head .lead {
+    max-width: none;
+  }
+
+  #worlds-grid {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+}

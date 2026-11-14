@@ -1,0 +1,4 @@
+/media/adryan/imaginedevel/Projetos/loomia/application/composer/build/CMakeFiles/loomia-composer-engine.dir
+/media/adryan/imaginedevel/Projetos/loomia/application/composer/build/CMakeFiles/loomia-composer.dir
+/media/adryan/imaginedevel/Projetos/loomia/application/composer/build/CMakeFiles/edit_cache.dir
+/media/adryan/imaginedevel/Projetos/loomia/application/composer/build/CMakeFiles/rebuild_cache.dir

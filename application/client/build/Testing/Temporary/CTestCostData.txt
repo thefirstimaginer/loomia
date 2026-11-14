@@ -1,0 +1,3 @@
+world_format 0 0
+---
+world_format

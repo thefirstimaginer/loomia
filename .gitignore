@@ -8,16 +8,16 @@ Ruzit
 /loomia-gameserver/loomia-gameserver.exe
 
 # Site
-/loomia-frontend/dist
-/loomia-admin/dist
-/loomia-admin/node_modules
+/frontend/main/dist
+/frontend/main/node_modules
+/frontend/admin/dist
+/frontend/admin/node_modules
 /dist
 /build
-/loomia-frontend/node_modules
 
 # Master server: banco/dados locais e handler gerado
 /loomia-masterserver/node_modules
-/loomia-masterserver/data/
+/server/data/
 /loomia-masterserver/dist/
 /loomia-masterserver/public/download/
 /data
