@@ -1,0 +1,30 @@
+/*Esse arquivo serve apenas para mexer em elementos com classes ou id's no HTML*/
+
+@import url(./style.css);
+
+/* Header Styles*/
+
+/* Panel / Cards */
+.panel{
+    background-color: var(--panel);
+    border: 3px solid var(--border);
+}
+.panelTitle{
+    margin: 0;
+    background-color: var(--bgn1);
+    border-bottom: 3px solid var(--border);
+    font-weight: bold;
+}
+
+/* Main Section */
+#mainContainer{
+    display: flex;
+    padding-inline: 2rem;
+}
+#mainContainer > img{
+    height: 20rem;
+}
+#mainContainer > .container{
+    display: flex;
+    flex-direction: column;
+}

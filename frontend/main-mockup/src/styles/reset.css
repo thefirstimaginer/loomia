@@ -1,0 +1,56 @@
+/* ==========================================================================
+   Reset + variáveis de design system
+   ========================================================================== */
+
+:root {
+  --ink: #16202c;
+  --ink-soft: #4c5b6c;
+  --paper: #f7f4ec;
+  --panel: #ffffff;
+  --line: #d9d2c2;
+  --loomia: #e9b52b;
+  --loomia-dark: #c8931a;
+  --sky: #96c8f0;
+  --grass: #68a03c;
+  --danger: #c0392b;
+  --ok: #2e8b57;
+
+  font-family: 'Snowman', cursive;
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+@font-face {
+  font-family: 'Snowman';
+  src: url('../assets/fonts/Snowman.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100svh;
+  background: linear-gradient(var(--sky), var(--paper));
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+code {
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  background: #eef2f7;
+  border: 1px solid #d5dde7;
+  padding: 1px 5px;
+  font-size: 0.85em;
+}

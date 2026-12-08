@@ -1,0 +1,524 @@
+/* ==========================================================================
+   Componentes de UI — cada design aparece AQUI, uma única vez.
+   ========================================================================== */
+
+/* ---------- Botão base (único design de botão) ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  border: 0;
+  font-family: inherit;
+}
+
+.btn--primary {
+  background: linear-gradient(180deg, #f7cf55, var(--loomia) 45%, var(--loomia-dark));
+  border: 3px solid var(--ink);
+  color: #2a2000;
+  box-shadow: 0 4px 0 var(--ink);
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.btn--ghost {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 700;
+  padding: 11px 18px;
+}
+
+.btn--ghost:hover {
+  background: #fff;
+  border-color: var(--loomia);
+}
+
+.btn--danger {
+  color: var(--danger);
+  border-color: #e6c7c3;
+}
+
+.btn--subtle {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--ink-soft);
+  text-decoration: underline;
+  font-size: 13px;
+}
+
+.btn--link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+
+.btn--small {
+  padding: 9px 16px;
+  font-size: 13px;
+}
+
+.btn--medium {
+  padding: 16px 20px;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.btn--primary.btn--medium {
+  box-shadow: 0 5px 0 var(--ink);
+}
+
+.btn:disabled {
+  filter: grayscale(0.6);
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.btn:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+/* ---------- Campo de formulário (único design de input) ---------- */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.field__label {
+  font-weight: inherit;
+  color: inherit;
+}
+
+.field__input,
+.field__textarea {
+  border: 2px solid var(--ink);
+  padding: 10px 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+  background: #fffdf7;
+  text-transform: none;
+  letter-spacing: 0;
+  width: 100%;
+}
+
+.field__textarea {
+  min-height: 150px;
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  font-size: 12.5px;
+  resize: vertical;
+}
+
+.field__input:focus,
+.field__textarea:focus {
+  outline: 3px solid rgba(233, 181, 43, 0.5);
+}
+
+.field__input--error,
+.field__textarea--error {
+  border-color: var(--danger);
+}
+
+.field__error {
+  color: var(--danger);
+  font-weight: 600;
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+
+.field__hint {
+  color: var(--ink-soft);
+  font-size: 11px;
+  margin: 4px 0 0;
+}
+
+.field.compact {
+  font-size: 12px;
+}
+
+/* ---------- Card (único design de container branco com borda) ---------- */
+.card {
+  background: var(--panel);
+  border: 3px solid var(--ink);
+  padding: 18px 20px;
+  box-shadow: 4px 4px 0 rgba(22, 32, 44, 0.1);
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 19px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.card__body {
+  display: grid;
+  gap: 12px;
+}
+
+.card__footer {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+/* ---------- Cabeçalho de página (único design) ---------- */
+.page-head {
+  margin-bottom: 18px;
+  background: var(--panel);
+  border: 3px solid var(--ink);
+  padding: 20px 24px;
+  box-shadow: 4px 4px 0 rgba(22, 32, 44, 0.1);
+}
+
+.page-head h1,
+.gate h1,
+.auth-card h1 {
+  font-size: clamp(28px, 3.4vw, 42px);
+  margin: 4px 0 6px;
+  letter-spacing: -0.02em;
+}
+
+/* ---------- Tipografia auxiliar ---------- */
+.eyebrow {
+  margin: 0 0 10px;
+  font-size: 12px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  color: #8a6a12;
+  font-weight: 800;
+}
+
+.lead {
+  margin: 0 0 24px;
+  color: var(--ink-soft);
+  font-size: 16px;
+  line-height: 1.55;
+  max-width: 54ch;
+}
+
+.muted {
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+.muted.small,
+.small {
+  font-size: 12.5px;
+}
+
+/* ---------- Estados e utilitários ---------- */
+.empty-state {
+  grid-column: 1 / -1;
+  background: var(--panel);
+  border: 1px dashed var(--line);
+  padding: 30px;
+  text-align: center;
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+}
+
+.empty-state h3 {
+  margin: 0;
+  font-size: 19px;
+  color: var(--ink);
+}
+
+.empty-state p {
+  margin: 4px 0 0;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.pill {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  background: #eef2f7;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.pill.live {
+  background: rgba(46, 139, 87, 0.14);
+  color: var(--ok);
+}
+
+.steps {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+  color: var(--ink-soft);
+}
+
+.steps strong {
+  color: var(--ink);
+}
+
+.plain-list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--ink-soft);
+  display: grid;
+  gap: 6px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.form-error,
+.form-success {
+  margin: 0;
+  font-weight: 600;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.form-error {
+  background: #fdecea;
+  color: var(--danger);
+  border: 1px solid #f3c9c3;
+}
+
+.form-success {
+  background: rgba(46, 139, 87, 0.1);
+  color: var(--ok);
+  border: 1px solid rgba(46, 139, 87, 0.3);
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--ink-soft);
+  grid-column: 1 / -1;
+}
+
+/* ---------- Links textuais ---------- */
+.ghost-link,
+.mini-cta,
+.subtle-link,
+.link-button {
+  text-decoration: none;
+}
+
+.ghost-link {
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.mini-cta {
+  background: var(--ink);
+  color: #fff;
+  padding: 7px 14px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* ---------- Header / rodapé ---------- */
+.status-meta {
+  color: var(--ink-soft);
+  font-weight: 600;
+  font-size: 11px;
+}
+
+.profile-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 700;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 6px 14px;
+}
+
+.profile-chip small {
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.profile-dot {
+  width: 9px;
+  height: 9px;
+  background: var(--ok);
+}
+
+/* ---------- Listas de itens (único design de linha de lista) ---------- */
+.item-list,
+.people-list,
+.request-list,
+.ticket-list,
+.chat-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.item-list li,
+.people-list li,
+.request-list li,
+.ticket-list li,
+.chat-list li {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid var(--line);
+  padding: 12px 14px;
+  background: #fbfaf6;
+}
+
+.request-list li,
+.ticket-list li {
+  display: grid;
+}
+
+/* ---------- Cartão de mapa (borda 1px, estilo linha) ---------- */
+.map-card {
+  text-align: left;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 16px;
+  cursor: pointer;
+  display: grid;
+  gap: 8px;
+  transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.map-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--loomia);
+}
+
+.map-card.selected {
+  border-color: var(--loomia);
+  box-shadow: 0 0 0 3px rgba(233, 181, 43, 0.25);
+}
+
+.map-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+
+.map-card-desc {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 13px;
+  min-height: 34px;
+}
+
+.map-card footer {
+  display: flex;
+  justify-content: space-between;
+  color: var(--ink-soft);
+  font-size: 12px;
+  border-top: 1px dashed var(--line);
+  padding-top: 8px;
+}
+
+/* ---------- Cartão de avatar (fundo off-white, borda 1px) ---------- */
+.avatar-card {
+  background: #fbfaf6;
+  border: 1px solid var(--line);
+  padding: 14px;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.avatar-card.active {
+  border-color: var(--loomia);
+  box-shadow: 0 0 0 3px rgba(233, 181, 43, 0.22);
+}
+
+.avatar-card h3 {
+  margin: 0;
+  font-size: 15px;
+  text-align: center;
+}
+
+.avatar-card-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* ---------- Gate (404 / requer-login) ---------- */
+.gate {
+  background: var(--panel);
+  border: 3px solid var(--ink);
+  padding: 40px;
+  max-width: 640px;
+  margin: 30px auto;
+  box-shadow: 4px 4px 0 rgba(22, 32, 44, 0.1);
+}
+
+/* ---------- Layouts de página ---------- */
+.split-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.inline-form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.inline-form input {
+  flex: 1;
+  min-width: 180px;
+  border: 1px solid var(--line);
+  padding: 9px 12px;
+  font: inherit;
+}
+
+.request-message {
+  margin: 8px 0 0;
+  padding: 8px 10px;
+  border-left: 3px solid var(--loomia);
+  background: rgba(233, 181, 43, 0.1);
+  font-size: 13.5px;
+  color: var(--ink);
+}

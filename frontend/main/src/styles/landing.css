@@ -163,7 +163,6 @@
 
 .world-thumb {
   border: 2px solid var(--ink);
-  border-radius: 8px;
   background: var(--sky);
   aspect-ratio: 4 / 3;
   display: flex;
@@ -191,9 +190,8 @@
 
 .hero-features {
   display: flex;
-  gap: 14px;
   margin: 20px 0;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
 }
 
 .hero-feature {

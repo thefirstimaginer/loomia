@@ -1,0 +1,427 @@
+/* ==========================================================================
+   Páginas específicas — apenas layout/posição. Designs de componentes vivem
+   em components.css (uma única vez cada).
+   ========================================================================== */
+
+.page {
+  padding: 26px 0 10px;
+  display: grid;
+  gap: 22px;
+}
+
+/* ---------- Explorar ---------- */
+#explore-page .page-head .btn--primary {
+  width: auto;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+#search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 6px 12px;
+  min-width: min(420px, 100%);
+}
+
+#search-box input {
+  border: 0;
+  outline: none;
+  background: transparent;
+  padding: 8px 4px;
+  flex: 1;
+  font-size: 15px;
+}
+
+#search-count {
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+#map-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 14px;
+}
+
+.map-grid-item {
+  list-style: none;
+}
+
+.map-card {
+  display: flex;
+  gap: 12px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 12px;
+  cursor: pointer;
+  transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.map-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--loomia);
+}
+
+.map-card__thumbnail {
+  flex-shrink: 0;
+}
+
+.map-thumb {
+  width: 120px;
+  height: 90px;
+  border: 2px solid var(--ink);
+  background: var(--sky);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: bold 28px "Snowman", Helvetica, Arial, sans-serif;
+  color: var(--ink-soft);
+  overflow: hidden;
+}
+
+.map-card__body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.map-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.map-card__header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.map-card__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12px;
+  color: var(--ink-soft);
+  line-height: 1.4;
+}
+
+.map-card__meta span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.map-card__desc {
+  margin: 0;
+  font-size: 12px;
+  color: var(--ink-soft);
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.map-card__footer {
+  margin-top: 6px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--ink-soft);
+  font-weight: 700;
+}
+
+/* ---------- Download ---------- */
+#download-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.download-grid-item {
+  list-style: none;
+}
+
+.code-block {
+  color: #d7e6ff;
+  padding: 14px;
+  font-size: 12.5px;
+  overflow-x: auto;
+  margin: 0 0 12px;
+}
+
+/* ---------- Perfil ---------- */
+#profile-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 22px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+#profile-identity {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+#profile-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+#profile-actions .btn--primary,
+#profile-actions .btn--ghost {
+  width: auto;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+#avatars-card h2,
+#editor-card h2 {
+  margin-top: 0;
+}
+
+#avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.avatar-grid-item {
+  list-style: none;
+}
+
+#bio-field {
+  grid-column: 1 / -1;
+}
+
+/* ---------- Boas-vindas (banner com gradiente único) ---------- */
+#welcome-banner {
+  background: linear-gradient(135deg, rgba(150, 200, 240, 0.45), rgba(233, 181, 43, 0.28));
+  border: 1px solid var(--line);
+  padding: 28px 32px;
+}
+
+#welcome-banner h1 {
+  margin: 0 0 8px;
+}
+
+/* ---------- Club ---------- */
+#club-page {
+  padding-top: 0;
+}
+
+/* ---------- Página de um mundo (estilo catálogo de jogos) ---------- */
+
+#world-hero-row,
+.world-hero-row {
+  display: flex;
+  gap: 26px;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.world-thumb-large {
+  flex-shrink: 0;
+  width: 600px;
+  height: 340px;
+  border: 3px solid var(--ink);
+  background: var(--sky);
+  overflow: hidden;
+  box-shadow: 4px 4px 0 rgba(22, 32, 44, 0.1);
+}
+
+.world-thumb-large .preview-frame {
+  width: 100%;
+  height: 100%;
+  border: none;
+  box-shadow: none;
+}
+
+.world-thumb-large .preview-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#world-info-card,
+.world-info-panel {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 340px;
+}
+
+#world-info-card .card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.world-info-panel h1 {
+  margin: 0 0 8px;
+  font-size: clamp(28px, 3.4vw, 42px);
+  letter-spacing: -0.02em;
+}
+
+.world-info-panel .lead {
+  margin: 0 0 14px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  max-width: none;
+}
+
+.world-stats {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.stat-chip {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  background: #eef2f7;
+  color: var(--ink-soft);
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.stat-chip.star {
+  color: var(--ink);
+}
+
+.pill.live {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  background: rgba(46, 139, 87, 0.14);
+  color: var(--ok);
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.form-actions.world-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.form-actions.world-actions .btn--ghost.btn--danger {
+  color: var(--danger);
+  border-color: #e6c7c3;
+}
+
+.form-actions.world-actions .btn--ghost.btn--danger:hover {
+  background: #fdecea;
+  border-color: var(--danger);
+}
+
+.client-note {
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin-top: 6px;
+}
+
+.client-note .btn--subtle {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Descrição do mundo em card */
+.description-text {
+  font-size: 15px;
+  color: var(--ink-soft);
+  line-height: 1.6;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+/* ---------- Autor / criador ---------- */
+
+.author-header {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.author-avatar {
+  flex-shrink: 0;
+}
+
+.author-avatar .avatar-placeholder {
+  width: 64px;
+  height: 80px;
+  background: linear-gradient(180deg, #dbe9f7, #f4f1e8);
+  border: 1px solid var(--line);
+}
+
+.author-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.author-meta h2 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  letter-spacing: 0.4px;
+}
+
+.author-meta .muted {
+  font-size: 12px;
+  font-style: normal;
+}
+
+/* ---------- Botão de perigo (reportar) ---------- */
+
+.btn--danger {
+  color: var(--danger);
+  border: 1px solid #e6c7c3;
+  padding: 11px 18px;
+  font-weight: 700;
+}
+
+.btn--danger:hover {
+  background: #fdecea;
+  border-color: var(--danger);
+}
+
+@media (max-width: 900px) {
+  #search-box {
+    min-width: 100%;
+  }
+  #auth-card {
+    width: 95%;
+  }
+  #world-hero-row,
+  .world-hero-row {
+    flex-direction: column;
+  }
+  .world-thumb-large {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+}

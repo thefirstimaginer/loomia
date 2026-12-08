@@ -1,0 +1,31 @@
+/* ==========================================================================
+   Páginas de autenticação (login / registro) — apenas layout.
+   Componentes (card, botão, field) usam classes de components.css.
+   ========================================================================== */
+
+#auth-page {
+  display: grid;
+  place-items: start center;
+}
+
+.auth-form {
+  display: grid;
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.auth-form.grid-2,
+.map-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.span-2 {
+  grid-column: 1 / -1;
+}
+
+.auth-alt {
+  color: var(--ink-soft);
+  font-size: 14px;
+}

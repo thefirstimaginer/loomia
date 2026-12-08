@@ -1,0 +1,22 @@
+/* ==========================================================================
+   Point de entrada único dos estilos — importa os módulos CSS.
+   Cada módulo vive em src/styles/ e usa seletores por id quando possível.
+   ========================================================================== */
+
+/* Design system + reset */
+@import './styles/reset.css';
+
+/* Layout global (container, header, footer) */
+@import './styles/layout.css';
+
+/* Componentes de UI (btn, field, card, page-head, etc.) */
+@import './styles/components.css';
+
+/* Página inicial (landing) */
+@import './styles/landing.css';
+
+/* Páginas de autenticação (login / registro) */
+@import './styles/auth.css';
+
+/* Páginas específicas (explore, profile, download, welcome, etc.) */
+@import './styles/pages.css';
